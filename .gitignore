@@ -1,5 +1,5 @@
 # =============================================================================
-# Global .gitignore — HaPaDa workspace
+# Global .gitignore — Hapada workspace
 # -----------------------------------------------------------------------------
 # Source of truth: the `common-files` repo. `dev-env` syncs this file into every
 # project root and refreshes it on each update, so DO NOT edit it inside a
